@@ -1,0 +1,28 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+artifacts
+
+# Frontend
+frontend/node_modules
+frontend/.next
+frontend/out
+frontend/build
+frontend/.env.local
+test
+
+# OS
+.DS_Store
+
+.github
+
+
+setup.ps1
+start.ps1
+DEPLOYMENT.md
